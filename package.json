@@ -4,8 +4,8 @@
   "description": "this rwanda booking tour",
   "main": "index.js",
   "scripts": {
-    "dev-start": "nodemon --exec babel-node ./server.js",
-    "start": "babel-node ./server.js",
+    "dev-start": "node init && nodemon --exec babel-node ./server.js",
+    "start": "node init && babel-node ./server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
